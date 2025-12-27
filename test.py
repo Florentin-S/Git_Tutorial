@@ -8,4 +8,22 @@ def subtract(a, b):
 def multiply(a, b):
     return a * b
 
+def divide(a, b):
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
+    return a / b
+
+# Add some other more complex mathematical functions
+def power(a, b):
+    return a ** b
+
+def factorial(n):
+    if n < 0:
+        raise ValueError("Cannot compute factorial of negative numbers")
+    if n == 0 or n == 1:
+        return 1
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
 
